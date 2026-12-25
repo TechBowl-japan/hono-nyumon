@@ -1,0 +1,19 @@
+{
+  "name": "Station 19",
+  "id": 941,
+  "prepare": [],
+  "tests": [
+    {
+      "type": "junit-compat",
+      "command": "pnpm",
+      "args": [
+        "vitest",
+        "run",
+        "--reporter=junit",
+        "--outputFile=./test-outputs/station19.xml",
+        "./tests/station19.test.ts"
+      ],
+      "reportFile": "/test-outputs/station19.xml"
+    }
+  ]
+}
